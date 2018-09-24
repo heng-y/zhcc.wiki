@@ -1,3 +1,3 @@
 Welcome to the ZHCC wiki.
 
-For now, please use README.md. Wiki is still in progress.
+ZHCC is a tool make so you can write C in chinese. This is achieved with a series of `#define`s and `typedef`s. 
